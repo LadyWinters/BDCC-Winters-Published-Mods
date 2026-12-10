@@ -1,10 +1,14 @@
-NAME: Winters Expanded Base Species
-AUTHOR: Avery Winters
-CATEGORY: Bodyparts
-MOD VERSION: 1.7
-CREDIT: Code Improvements: Selinoccino, Assets: Anon
-DEPENDENCIES: [Winters Core Module](<https://github.com/LadyWinters/BDCC-Winters-Published-Mods/tree/main/1.WintersCoreModule>)
-DESCRIPTION: Expands the base BDCC species with new options. Contains Hyena, Jackal, Sabertooth, Dragons+, Equines+, FluffyBodyparts, ScaleyBodyparts and Buff baseparts
-CHANGELOG: Added buff base limbs
-NOTES: @ me or make a thread if anything is broken.
+*NAME:* Anons Base Species Expansion V1.8
+*AUTHOR:* Avery Winters & Selinoccino
+*CATEGORY:* Bodyparts
+*DEPENDENCIES:* [Winters Core Module](<https://github.com/LadyWinters/BDCC-Winters-Published-Mods/tree/main/1.WintersCoreModule>)
+*CREDIT:* Code Improvements: Selinoccino, Assets: Anon
+*COMPATIBILITY:* N/A
+*CHANGELOG:* Added Attribute based bodypart variations to base bodyparts.
+*DESCRIPTION:* 
+This mod, like all my mods, is 100% written with care; no LLMs were consulted or used in the creation of this mod.
+
+A collection of bodyparts intended to expand the variety of looks for base species including sabertooths for canines and felines, jackal parts, hyena parts and the combination of equines and dragons plus. Base bodyparts now have options for clawed/clawless and buff ect.
+
+*NOTES:* @ me or make a thread if anything is broken.
 There is a [Kofi link](<https://ko-fi.com/averyshobbies>) in my discord Bio if anyone wants to show financial appreciation for my time.
