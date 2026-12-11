@@ -5,7 +5,7 @@
 *COMPATABILITY:* Winters Core Module (WintersCoreModule) is required for all other WintersModules as Core holds all the Custom Bodypart Slots/Inventory Slots as well as custom scripts and templates that my other mods depend on.
 *CHANGELOG:* Added dependency files for new ExpandedBase update
 *CONTRIBUTIONS:*
-Selinoccino is my Co-Author and has been critical in the creation of this mod. She has provided code help and advice throughout and is directly responisble for the CodeGeneration scripts.
+Selinoccino is my Co-Author and has been critical in the creation of this mod. She has provided code help and advice throughout and is directly responsible for the CodeGeneration scripts.
 *DESCRIPTION:* 
 This mod, like all my mods, is 100% written with care; no LLMs were consulted or used in the creation of this mod. Additionally I do not consent to my work being fed to AI in any way and an Anti AI license has been included.
 
