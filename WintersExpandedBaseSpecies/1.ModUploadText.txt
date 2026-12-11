@@ -1,14 +1,16 @@
-*NAME:* Anons Base Species Expansion V1.8
+*NAME:* Anons Base Species Expansion V1.8.5
 *AUTHOR:* Avery Winters & Selinoccino
 *CATEGORY:* Bodyparts
 *DEPENDENCIES:* [Winters Core Module](<https://github.com/LadyWinters/BDCC-Winters-Published-Mods/tree/main/1.WintersCoreModule>)
 *CREDIT:* Code Improvements: Selinoccino, Assets: Anon
 *COMPATIBILITY:* N/A
-*CHANGELOG:* Added Attribute based bodypart variations to base bodyparts.
+*CHANGELOG:* Fixed injured Jackal ears
 *DESCRIPTION:* 
 This mod, like all my mods, is 100% written with care; no LLMs were consulted or used in the creation of this mod.
 
 A collection of bodyparts intended to expand the variety of looks for base species including sabertooths for canines and felines, jackal parts, hyena parts and the combination of equines and dragons plus. Base bodyparts now have options for clawed/clawless and buff ect.
+
+Selinoccino and I have set up bodypart variations into the attribute system. So when selecting the basegame body, arms or legs you will see a "Change Current" button that lets you select options for that bodypart.
 
 *NOTES:* @ me or make a thread if anything is broken.
 There is a [Kofi link](<https://ko-fi.com/averyshobbies>) in my discord Bio if anyone wants to show financial appreciation for my time.
