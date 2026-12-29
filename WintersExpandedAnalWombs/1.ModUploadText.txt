@@ -1,0 +1,15 @@
+*NAME:* Winters Expanded Anal Wombs V1.0
+*AUTHOR:* Avery Winters & Selinoccino
+*CATEGORY:* Bodyparts
+*DEPENDENCIES:* [Winters Core Module](<https://github.com/LadyWinters/BDCC-Winters-Published-Mods/tree/main/1.WintersCoreModule>) & RodentUtils
+*COMPATABILITY:* N/A
+*CHANGELOG:* Rebranded and remade for mod options
+*CONTRIBUTIONS:*
+Selinoccino is my Co-Author and has been critical in the creation of this mod. She has set up the mod options.
+*DESCRIPTION:* 
+This mod, like all my mods, is 100% written with care; no LLMs were consulted or used in the creation of this mod. Additionally I do not consent to my work being fed to AI in any way and an Anti AI license has been included.
+
+Makes the Anal Womb spawn on Dynamic NPCs as they generate in the prison. Mod options allow tweaking of spawn chance based on gender. Default settings are set to allow a fully breedable prison.
+
+*NOTES:* @ me or make a thread if anything is broken.
+There is a [Kofi link](<https://ko-fi.com/averyshobbies>) in my discord Bio if anyone wants to show financial appreciation for my time.

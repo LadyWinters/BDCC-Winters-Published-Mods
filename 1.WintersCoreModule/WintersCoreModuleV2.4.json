@@ -1,0 +1,7 @@
+{
+    "name": "WintersCoreModule",
+    "description": "\n[i]REQUIREMENTS[/i]: \nThis mod depends on Rat's Rodent Utilities (RodentUtils) made by Selinoccino to run mod options and other features. \n\nThis mod, like all my mods, is 100% written with care; no LLMs were consulted or used in the creation of this mod. Additionally I do not consent to my work being fed to AI in any way and an Anti AI license has been included. \n\n[i]CONTRIBUTIONS[/i]: \nSelinoccino is my Co-Author and has been critical in the creation of this mod. She has provided code help and advice throughout. She is also directly responsible for creating the CodeGen files that run the automatic Hypertus Compatability files, creating the Archetype systems implemented in Core and creating the Multiple Hybrids functionality provided. \n\n[i]DESCRIPTION[/i]: \nThis contains resources my mods use in common. Using a dependency helps reduce duplicated code and reduce file size and numbers of code lines required in all my other mods. Thanks to Selinoccino, now includes functionality for Mutliple Hybrids. \n\nNOTES: @ me or make a thread if anything is broken.\nThere is a [url=https://ko-fi.com/averyshobbies]Kofi link[/url] if anyone wants to show financial appreciation for my time.",
+    "author": "Avery Winters & Selinoccino",
+    "modversion": "2.4",
+    "gameversion": "*"
+}
